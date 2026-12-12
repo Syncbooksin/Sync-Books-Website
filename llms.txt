@@ -7,6 +7,7 @@
 - Software: QuickBooks Online, Xero, Zoho Books, Tally; payroll platforms Rippling, ADP, Deel, Ontop
 - How we work: 100% cloud-based and remote-first; reply within 24 hours; monthly reviews; quarterly deep dives
 - Getting started: free bookkeeping health check (no cost, no commitment), then setup and clean-up, then monthly close
+- Based in Hyderabad, India; serving clients in the United States
 - Founder: Bharat Agarwal (https://www.linkedin.com/in/bharat-agarwal-547b28276)
 - Contact: accounts@syncbooks.in
 - Not the same company as SynkBooks (a bookkeeping app by Tax Lab) or the SyncBooks! ebook reader app
@@ -17,6 +18,9 @@
 - [QuickBooks Online bookkeeping services](https://syncbooks.in/quickbooks-online-bookkeeping): Outsourced QuickBooks Online bookkeeping by Intuit Certified QuickBooks ProAdvisors: categorisation, reconciliations, month-end close and reports for US startups.
 - [Catch-up and clean-up bookkeeping](https://syncbooks.in/catch-up-bookkeeping): Months behind on your books? Sync Books catches up and cleans up QuickBooks Online, Xero and Zoho Books for US startups before tax season, a fundraise or an audit.
 - [How to choose an outsourced bookkeeping firm for a US startup](https://syncbooks.in/how-to-choose-an-outsourced-bookkeeping-firm): A practical checklist for US founders choosing an outsourced or offshore bookkeeping firm: software, close dates, scope, people, security, CPA hand-off, pricing and red flags.
+- [Month-end close checklist for US startups](https://syncbooks.in/month-end-close-checklist-for-startups): A step-by-step month-end close checklist for US startups on QuickBooks Online or Xero: reconciliations, accruals, payroll, deferred revenue, review and reporting.
+- [QuickBooks Online vs Xero for US startups](https://syncbooks.in/quickbooks-online-vs-xero-for-us-startups): QuickBooks Online vs Xero for US startups and SaaS companies: how they compare on US adoption, CPA familiarity, integrations, payroll, multi-currency and reporting.
 
 ## Profiles
 - LinkedIn: https://www.linkedin.com/company/sync-books/
+- Clutch: https://clutch.co/profile/sync-books
